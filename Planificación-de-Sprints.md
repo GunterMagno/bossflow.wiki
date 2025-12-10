@@ -241,5 +241,4 @@ Cerrar el proyecto completando toda la documentación técnica y de usuario nece
 
 ---
 
-**Última actualización:** Diciembre 10, 2025  
-**Metodología:** SCRUM
+**Última actualización:** Diciembre 10, 2025
