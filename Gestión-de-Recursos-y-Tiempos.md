@@ -1,0 +1,1 @@
+Cómo habéis gestionado la asignación de tareas y tiempos.
