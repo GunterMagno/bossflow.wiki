@@ -1,0 +1,1 @@
+Explicación de cómo habéis implementado SCRUM
