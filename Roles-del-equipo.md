@@ -1,0 +1,1 @@
+Tabla con los roles rotativos por sprint.
