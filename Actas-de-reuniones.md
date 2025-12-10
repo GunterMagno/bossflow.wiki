@@ -1,5 +1,5 @@
-## Daily Scrums: Solo impedimentos significativos.
+## Daily Scrums
     
-## Sprint Reviews: Resumen de lo completado en cada sprint.
+## Sprint Reviews
     
-## Sprint Retrospectives: ¿Qué funcionó bien? ¿Qué mejorar?
+## Sprint Retrospectives
