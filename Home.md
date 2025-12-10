@@ -5,7 +5,8 @@ Bossflow es una aplicación web para diseñar diagramas de flujo interactivos or
 
 Aquí tienes las páginas principales de la wiki:
 
-- [Metodología SCRUM](Metodología-SCRUM.md)
-- [Roles del equipo](Roles-del-equipo.md)
-- [Planificación de Sprints](Planificación-de-Sprints.md)
-- [Gestión de Recursos y Tiempos](Gestión-de-Recursos-y-Tiempos.md)
+- [Metodología SCRUM](https://github.com/GunterMagno/BossFlow/wiki/Metodología-SCRUM)
+- [Roles del equipo](https://github.com/GunterMagno/BossFlow/wiki/Roles-del-equipo)
+- [Planificación de Sprints](https://github.com/GunterMagno/BossFlow/wiki/Planificación-de-Sprints)
+- [Acta de reuniones](https://github.com/GunterMagno/BossFlow/wiki/Actas-de-reuniones)
+- [Gestión de Recursos y Tiempos](https://github.com/GunterMagno/BossFlow/wiki/Gestión-de-Recursos-y-Tiempos)
