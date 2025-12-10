@@ -30,7 +30,7 @@ Este documento detalla la planificación del proyecto BossFlow organizado en 6 s
 ## SPRINT 1: Setup y Arquitectura Base
 
 **Duración:** Semana 1 (31 Oct - 6 Nov 2024)  
-**Estimación Total:** 43 horas  
+**Estimación Total:** 58 horas  
 **Issues:** 20
 
 ### Objetivo del Sprint
@@ -67,7 +67,7 @@ Establecer la base técnica del proyecto configurando el repositorio, las herram
 ## SPRINT 2: Autenticación y Gestión de Usuarios
 
 **Duración:** Semana 2 (7 Nov - 13 Nov 2024)  
-**Estimación Total:** 55 horas  
+**Estimación Total:** 60 horas  
 **Issues:** 21
 
 ### Objetivo del Sprint
@@ -105,7 +105,7 @@ Implementar un sistema de autenticación completo y seguro utilizando JWT que pe
 ## SPRINT 3: CRUD de Diagramas
 
 **Duración:** Semana 3 (14 Nov - 20 Nov 2024)  
-**Estimación Total:** 60 horas  
+**Estimación Total:** 55 horas  
 **Issues:** 21
 
 ### Objetivo del Sprint
@@ -143,7 +143,7 @@ Desarrollar la funcionalidad central del proyecto implementando el CRUD completo
 ## SPRINT 4: Editor Visual y Funcionalidades Avanzadas
 
 **Duración:** Semana 4 (21 Nov - 27 Nov 2024)  
-**Estimación Total:** 67 horas  
+**Estimación Total:** 62 horas  
 **Issues:** 21
 
 ### Objetivo del Sprint
@@ -181,7 +181,7 @@ Implementar el editor visual completo con React Flow incluyendo nodos personaliz
 ## SPRINT 5: Funcionalidades Avanzadas y Testing
 
 **Duración:** Semana 5 (28 Nov - 4 Dic 2024)  
-**Estimación Total:** 68 horas  
+**Estimación Total:** 53 horas  
 **Issues:** 19
 
 ### Objetivo del Sprint
@@ -217,7 +217,7 @@ Enriquecer la aplicación con funcionalidades avanzadas como soporte para imáge
 ## SPRINT 6: Documentación y Cierre del Proyecto
 
 **Duración:** Semana 6 (5 Dic - 12 Dic 2024)  
-**Estimación Total:** 31 horas  
+**Estimación Total:** 29 horas  
 **Issues:** 10
 
 ### Objetivo del Sprint
@@ -237,7 +237,6 @@ Cerrar el proyecto completando toda la documentación técnica y de usuario nece
 | #103 | Preparar entrega final | Daniel Montes | 2 | 7 |
 | - | Trabajar en documentación | Jesús López Pérez | 4 | 1 |
 | - | Trabajar en documentación | Alejandro Borrego | 4 | 1 |
-| - | Trabajar en documentación | Daniel Montes | 4 | 8 |
 
 ---
 
