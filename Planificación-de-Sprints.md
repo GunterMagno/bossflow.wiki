@@ -8,9 +8,9 @@ Este documento detalla la planificación del proyecto BossFlow organizado en 6 s
 
 ## Equipo del Proyecto
 
-- **Jesús López Pérez**: Product Owner / Frontend Lead
-- **Alejandro Borrego**: Backend Developer
-- **Daniel Montes**: Scrum Master / Full-stack Developer
+- **Jesús López Pérez**: Product Owner / Frontend Lead / DevOps
+- **Alejandro Borrego**: Backend Developer / QA / Testing
+- **Daniel Montes**: Scrum Master / Full-stack Developer / UI&UX Designer
 
 ---
 
