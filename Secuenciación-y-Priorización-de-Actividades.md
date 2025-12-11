@@ -1,5 +1,3 @@
-# Secuenciación y Priorización de Actividades
-
 ## Introducción
 
 La secuenciación y priorización de actividades es esencial en un proyecto Scrum para garantizar que el equipo trabaje en las tareas más críticas primero. Permite identificar qué tareas bloquean a otras, evita desperdiciar esfuerzo en funcionalidades de menor importancia y mantiene al equipo alineado hacia los objetivos del sprint. Sin una priorización clara, el equipo pierde dirección y puede invertir tiempo en tareas que no aporten valor inmediato al producto.
