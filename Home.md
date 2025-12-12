@@ -2,7 +2,7 @@
 
 Bossflow es una aplicación web para diseñar diagramas de flujo interactivos orientados a planificar estrategias contra jefes de videojuegos. Cada nodo representa una acción, decisión o efecto, y las conexiones modelan el flujo de la estrategia. Está pensada para jugadores, diseñadores y equipos que quieren documentar tácticas complejas de forma visual.
 
-Este repositorio incluye la aplicación completa (frontend y backend), documentación técnica y guías de uso
+Este repositorio incluye la aplicación completa (frontend y backend), documentación técnica y guías de uso. La documentación JSDoc de github pages se puede acceder [aquí](https://guntermagno.github.io/BossFlow/) (github pages)
 
 Enlaces de las páginas principales de la wiki:
 
